@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alumni - CSE Department</title>
+  <link rel="stylesheet" href="dept.css" />
+    <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #222;
+      background-color: #f9fafc;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      font-size: 1.8rem;
+      padding: 20px 0;
+    }
+
+    .banner {
+      text-align: center;
+      margin-top: 15px;
+      padding: 20px 0;
+    }
+
+    .banner img {
+      width: 80%;
+      height: auto;
+    }
+
+    .cta {
+      margin-top: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #003366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 5px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #00509e;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 15px;
+      text-align: justify;
+    }
+
+    h2, h3 {
+      color: #003366;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    /* Alumni Scroll Section */
+    .alumni-carousel {
+      position: relative;
+      overflow: hidden;
+      margin: 30px 0;
+    }
+
+    .alumni-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+    }
+
+    .alumni-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .alumni-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 15px;
+      width: 220px;
+      flex-shrink: 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      margin-right: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .alumni-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .alumni-card img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .alumni-card h4 {
+      margin: 10px 0 5px;
+      color: #003366;
+    }
+
+    .alumni-card p {
+      margin: 5px 0;
+      font-size: 0.95em;
+    }
+
+    .alumni-card .year {
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #003366;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      font-size: 20px;
+      transition: background 0.3s;
+      z-index: 2;
+    }
+
+    .arrow:hover {
+      background: #00509e;
+    }
+
+    .arrow.left {
+      left: 5px;
+    }
+
+    .arrow.right {
+      right: 5px;
+    }
+
+    .cta-section {
+      text-align: center;
+      margin: 40px 0;
+      background: #e8f1fa;
+      padding: 25px 15px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #003366;
+      color: white;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      .arrow { display: none; }
+      .alumni-card { width: 80%; }
+    }
+  </style>
+</head>
+<body>
+  <header>Alumni - Computer Science & Engineering</header>
+
+  <div class="banner">
+    <img src="nittelogo.png" alt="Department Banner">
+    <div class="cta">
+      <a href="index.html" class="btn">Home</a>
+      <a href="faculty.html" class="btn">Faculty</a>
+      <a href="alumni.html" class="btn">Alumni</a>
+      <a href="about.html" class="btn">About</a>
+      <a href="placement.html" class="btn">Placement</a>
+      <a href="contact.html" class="btn">Contact</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Celebrating Excellence: Our Distinguished Alumni</h2>
+    
+    <p style="text-align:center;max-width:900px;margin:20px auto;line-height:1.8;font-size:1.05em;">
+      The Computer Science & Engineering Department takes immense pride in our alumni who have built remarkable careers across the globe. From software engineers at Fortune 500 companies to entrepreneurs building innovative startups, our graduates are making significant contributions to the technology landscape. Their success spans leading corporations like Google, Microsoft, Amazon, and Oracle, as well as cutting-edge research at renowned universities worldwide.
+    </p>
+
+    <h3 style="margin-top:40px;">
+      <strong>A Legacy of Innovation and Leadership</strong>
+    </h3>
+    
+    <p style="text-align:center;max-width:900px;margin:20px auto;line-height:1.8;font-size:1.05em;">
+      Our alumni excel in diverse fields including artificial intelligence, cloud computing, cybersecurity, and data science. Many have contributed to open-source projects, published research papers, and secured patents for their innovative work. Their achievements bring recognition to our institution and strengthen the professional network that benefits current students through mentorship, internships, and placement opportunities.
+    </p>
+
+    <h2 style="margin-top:50px;">Meet Our Notable Alumni</h2>
+    <p style="max-width:900px;margin:20px auto;text-align:center;line-height:1.7;font-size:1.05em;">
+      Here are some of our distinguished alumni who have made remarkable contributions in their fields. Their diverse career paths showcase the breadth of opportunities available to CSE graduates.
+    </p>
+
+
+
+    <div class="alumni-carousel" id="carousel">
+      <button class="arrow left" onclick="scrollLeft()">&#8249;</button>
+
+      <div class="alumni-track" id="alumniTrack">
+
+        <div class="alumni-card">
+          <img src="alumni1.jpeg" alt="Amol Revankar">
+          <h4>Mr. Amol Revankar</h4>
+          <p>Designation: Software Engineer</p>
+          <p>Organization: Accenture</p>
+          <p class="year">Year of Passing: 2019</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni2.jpeg" alt="Rhea Rodrigues">
+          <h4>Ms. Rhea Rodrigues</h4>
+          <p>Designation: Ph.D. Scholar in Oncology and Cancer Biology</p>
+          <p>Organization: University at Buffalo, New York</p>
+          <p class="year">Year of Passing: 2017</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni3.jpeg" alt="Deeksha Bangera">
+          <h4>Ms. Deeksha Bangera</h4>
+          <p>Designation: Graduate Engineer Trainee</p>
+          <p>Organization: Mercedes-Benz</p>
+          <p class="year">Year of Passing: 2019</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni4.jpeg" alt="Deeksha S N">
+          <h4>Ms. Deeksha S N</h4>
+          <p>Designation: Software Development Engineer</p>
+          <p>Organization: Oracle India Private Limited</p>
+          <p class="year">Year of Passing: 2019</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni5.jpeg" alt="Manjunatha U">
+          <h4>Mr. Manjunatha U</h4>
+          <p>Designation: Graduate Engineer Trainee</p>
+          <p>Organization: Mercedes-Benz R&D India</p>
+          <p class="year">Year of Passing: 2019</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni6.jpeg" alt="Shashank S Shetty">
+          <h4>Mr. Shashank S Shetty</h4>
+          <p>Designation: Software Engineer</p>
+          <p>Organization: MakeMyTrip & Goibibo</p>
+          <p class="year">Year of Passing: 2018</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni7.jpeg" alt="Siri Vikyath">
+          <h4>Ms. Siri Vikyath</h4>
+          <p>Designation: Senior Quality Assurance Engineer</p>
+          <p>Organization: Informatica</p>
+          <p class="year">Year of Passing: 2018</p>
+        </div>
+
+        <div class="alumni-card">
+          <img src="alumni8.jpeg" alt="Vandana Nayak">
+          <h4>Ms. Vandana Nayak</h4>
+          <p>Designation: Software Development Engineer</p>
+          <p>Organization: IBM India Software Labs</p>
+          <p class="year">Year of Passing: 2018</p>
+        </div>
+
+      </div>
+
+      <button class="arrow right" onclick="scrollRight()">&#8250;</button>
+    </div>
+
+    <div class="cta-section">
+      <h3>Are You an NMAMIT CSE Alumnus?</h3>
+      <p>Share your achievements and stay connected with your department!</p>
+      <a href="mailto:cse@nitte.edu.in" class="btn">Share Your Story</a>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Computer Science & Engineering Department, NMAMIT. All rights reserved.
+  </footer>
+<script>
+  const track = document.getElementById('alumniTrack');
+  const scrollAmount = 250; // pixels to scroll each time
+
+  function scrollLeft() {
+    // Stop auto-scroll briefly when user interacts
+    track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+  }
+
+  function scrollRight() {
+    track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+  }
+
+  // Auto-scroll
+  let autoScroll = setInterval(() => {
+    if (track.scrollLeft + track.clientWidth >= track.scrollWidth) {
+      track.scrollTo({ left: 0, behavior: 'smooth' });
+    } else {
+      track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    }
+  }, 2000);
+
+  // Optional: Pause auto-scroll on hover
+  track.addEventListener('mouseenter', () => clearInterval(autoScroll));
+  track.addEventListener('mouseleave', () => {
+    autoScroll = setInterval(() => {
+      if (track.scrollLeft + track.clientWidth >= track.scrollWidth) {
+        track.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+      }
+    }, 2000);
+  });
+</script>
+</body> 
+</html>

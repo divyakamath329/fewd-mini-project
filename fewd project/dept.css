@@ -1,0 +1,210 @@
+/* dept.css - main department stylesheet */
+
+/* General body styling */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header styling */
+header {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Banner image styling */
+.banner {
+  text-align: center;
+  padding: 20px;
+}
+
+.banner img {
+  display: block;
+  margin: 20px auto;
+  max-width: 95%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Second image inside .img */
+.img img {
+  display: block;
+  margin: 20px auto;
+  max-width: 95%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Call-to-action navigation buttons */
+.cta {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.cta .btn {
+  display: inline-block;
+  background-color: #003366;
+  color: white;
+  padding: 12px 25px;
+  margin: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.cta .btn:hover {
+  background-color: #0055a5;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 95%;
+  margin: 0 auto;
+  padding: 20px;
+  flex: 1;
+}
+
+/* Paragraph / info text styling */
+h3 {
+  width: 100%;
+  max-width: 95%;
+  margin: 20px auto;
+  padding: 0 10px;
+  text-align: justify;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Clubs Section */
+.clubs-section {
+  width: 100%;
+  max-width: 95%;
+  margin: 40px auto;
+  padding: 0 10px;
+}
+
+.clubs-section h2 {
+  text-align: center;
+  font-size: 2em;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.club {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.club-btn {
+  width: 100%;
+  background-color: #003366;
+  color: white;
+  padding: 15px;
+  font-size: 1em;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.club-btn:hover {
+  background-color: #0055a5;
+}
+
+.dropdown-icon {
+  width: 100px;
+  height: 100px;
+  margin-left: 10px;
+  vertical-align: middle;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.plus {
+  transition: transform 0.3s ease;
+  font-weight: bold;
+}
+
+.club-content {
+  display: none;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-top: 1px solid #ddd;
+}
+
+.club-content h3 {
+  display: flex;
+  align-items: center;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.club-content p {
+  margin: 0 0 10px 0;
+}
+
+.club-content a {
+  color: #003366;
+  text-decoration: none;
+}
+
+.club-content a:hover {
+  text-decoration: underline;
+}
+
+/* Results info */
+.results-info {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 600;
+  color: #003366;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner,
+  .container {
+    padding: 10px;
+  }
+
+  header {
+    font-size: 22px;
+    padding: 20px 10px;
+  }
+}

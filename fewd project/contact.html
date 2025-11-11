@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - CSE Department</title>
+  <link rel="stylesheet" href="dept.css" />
+  <style>
+/* ===================================== */
+/* CONTACT PAGE – polished professional UI */
+/* ===================================== */
+
+.contact-container {
+  max-width: 1300px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 50px 60px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-container:hover {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.contact-container h2 {
+  text-align: center;
+  color: #003366;
+  font-size: 2.2em;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.contact-info {
+  background-color: #eef4fb;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 35px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info p {
+  text-align: left;
+  margin: 10px 0;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.contact-info strong {
+  color: #003366;
+}
+
+/* ====== Form Styling ====== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+form label {
+  font-weight: 600;
+  color: #003366;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fdfdfd;
+  transition: all 0.25s ease;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #0055a5;
+  background-color: #fff;
+  box-shadow: 0 0 6px rgba(0, 85, 165, 0.25);
+  outline: none;
+}
+
+form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ====== Button Styling ====== */
+form .btn {
+  background-color: #003366;
+  color: #fff;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  align-self: center;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+form .btn:hover {
+  background-color: #0055a5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 85, 165, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 30px 20px;
+    margin: 30px 15px;
+  }
+
+  .contact-container h2 {
+    font-size: 1.7em;
+  }
+
+  form {
+    gap: 15px;
+  }
+
+  form .btn {
+    width: 100%;
+  }
+}
+  </style>
+</head>
+<body>
+  <header>Contact - Computer Science & Engineering</header>
+
+  <div class="banner">
+    <img src="nittelogo.png" alt="Department Banner" style="width: 80%; height:auto;">
+    <div class="cta">
+      <a href="index.html" class="btn">Home</a>
+      <a href="faculty.html" class="btn">Faculty</a>
+      <a href="alumni.html" class="btn">Alumni</a>
+      <a href="about.html" class="btn">About</a>
+      <a href="placement.html" class="btn">Placement</a>
+      <a href="contact.html" class="btn">Contact</a>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <div class="contact-container">
+    <h2>Contact Details</h2>
+
+    <div class="contact-info">
+      <p><strong>Department Office:</strong> NMAM Institute of Technology, Nitte</p>
+      <p><strong>Email:</strong> principal_nmamit@nitte.edu.in</p>
+      <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+      <p><strong>Address:</strong> NMAM Institute of Technology, Nitte - 574110, Karkala Taluk, Udupi District, Karnataka, India</p>
+    </div>
+
+    <h3 style="color:#003366;text-align:center;margin-bottom:20px;">Enquiry Form</h3>
+
+    <form onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+      <label>Name</label>
+      <input type="text" placeholder="Your name" required />
+
+      <label>Email</label>
+      <input type="email" placeholder="Your email" required />
+
+      <label>Message</label>
+      <textarea placeholder="Your message" required></textarea>
+
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>
+
+  <footer>
+    &copy; 2025 Computer Science & Engineering Department, NMAMIT. All rights reserved.
+  </footer>
+</body>
+</html>

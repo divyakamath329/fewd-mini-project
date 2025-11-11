@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Placements & Higher Studies - CSE Department</title>
+  <link rel="stylesheet" href="dept.css" />
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #222;
+      background-color: #f9fafc;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      font-size: 1.8rem;
+      padding: 20px 0;
+    }
+
+    .banner {
+      text-align: center;
+      margin-top: 15px;
+      padding: 10px 0;
+    }
+
+    .banner img {
+      width: 80%;
+      height: auto;
+    }
+
+    .cta {
+      margin-top: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #003366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin: 5px;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #00509e;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 40px auto;
+      padding: 0 15px;
+    }
+
+    h2, h3 {
+      color: #003366;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      line-height: 1.8;
+    }
+
+    .content-section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .content-section h3 {
+      color: #003366;
+      text-align: left;
+      margin-bottom: 20px;
+      font-size: 1.3rem;
+    }
+
+    .content-section ul {
+      text-align: left;
+      line-height: 1.8;
+      margin-left: 20px;
+    }
+
+    .content-section li {
+      margin: 15px 0;
+      padding-left: 10px;
+    }
+
+    .content-section p {
+      text-align: justify;
+      line-height: 1.8;
+      margin: 10px 0;
+    }
+
+    .companies-section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .companies-section h3 {
+      color: #003366;
+      text-align: left;
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+
+    .company-list {
+      text-align: justify;
+      line-height: 1.9;
+      margin: 15px 0;
+    }
+
+    .japanese-companies {
+      margin-left: 20px;
+      text-align: left;
+      line-height: 1.8;
+    }
+
+    .japanese-companies li {
+      margin: 10px 0;
+    }
+
+    .image-gallery {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .image-gallery h3 {
+      color: #003366;
+      margin-bottom: 25px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .gallery-item {
+      background: #f5f5f5;
+      padding: 15px;
+      border-radius: 8px;
+      border: 2px solid #e0e0e0;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      display: block;
+    }
+
+    .gallery-item p {
+      margin-top: 10px;
+      color: #003366;
+      font-weight: 500;
+    }
+
+    .slideshow-container {
+      max-width: 900px;
+      position: relative;
+      margin: 30px auto;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .slide.active {
+      display: block;
+      animation: fadeIn 1s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    .fade {
+      animation-name: fade;
+      animation-duration: 1.5s;
+    }
+
+    .slide-dots {
+      text-align: center;
+      padding: 15px 0;
+      background: white;
+    }
+
+    .dot {
+      cursor: pointer;
+      height: 12px;
+      width: 12px;
+      margin: 0 5px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.3s;
+    }
+
+    .dot.active {
+      background-color: #003366;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #003366;
+      color: white;
+      margin-top: 40px;
+      font-size: 0.9em;
+    }
+
+    @media (max-width: 768px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Placements & Higher Studies - Computer Science & Engineering</header>
+  
+  <div class="banner">
+    <img src="nittelogo.png" alt="Department Banner">
+    <div class="cta">
+      <a href="index.html" class="btn">Home</a>
+      <a href="faculty.html" class="btn">Faculty</a>
+      <a href="alumni.html" class="btn">Alumni</a>
+      <a href="about.html" class="btn">About</a>
+      <a href="placement.html" class="btn">Placement</a>
+      <a href="contact.html" class="btn">Contact</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <h2>Placements & Higher Studies</h2>
+    
+    <div class="slideshow-container">
+      <div class="slide fade">
+        <img src="slide1.jpeg" alt="Placement Image 1">
+      </div>
+      <div class="slide fade">
+        <img src="slide2.jpeg" alt="Placement Image 2">
+      </div>
+      <div class="slide fade">
+        <img src="slide3.jpeg" alt="Placement Image 3">
+      </div>
+      <div class="slide fade">
+        <img src="slide4.jpeg" alt="Placement Image 4">
+      </div>
+      <div class="slide-dots">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+    
+    <div class="content-section">
+      <h3>Major Initiatives / Measures</h3>
+      <p>
+        Placement coordination team of the Department of Computer Science & Engineering takes the following measures towards campus placements:
+      </p>
+      <ul>
+        <li><strong>Problem Solving Skills</strong> - Finding creative solutions for complex issues through HackerEarth that has 1000+ hackathons and 10,000+ programming challenges to date. Further through HackerRank a technology company that focuses on competitive programming challenges for both consumers and businesses (including Java, C++, PHP, Python, SQL, JavaScript).</li>
+        
+        <li>Regular industry interactions to help students in career development, developing leadership qualities and make them aware of actual industry functioning prior to the placement drive.</li>
+        
+        <li>Quality student workshops with resource persons from industries through Professional Societies.</li>
+        
+        <li>The team Visits industries and invites new companies for recruitment in coordination with Placement Department of the institute. Number of core companies has significantly increased in the past few years.</li>
+        
+        <li>Encourages students to take part in hackathons organized by various companies.</li>
+        
+        <li>Assists students of other branches to learn programming skills through special classes on programming in coordination with Placement Department.</li>
+        
+        <li>Facilitates alumni-institute interaction to connect to new companies.</li>
+        
+        <li>Assists in project-based learning (PBL) to improve programming skills.</li>
+        
+        <li>Arranges Special technical sessions required for specific core companies. For example, our faculty have trained the students on Network Security for the students aspiring placements in Sony India Pvt Ltd.</li>
+      </ul>
+      
+      <p style="margin-top:25px;">
+        In addition to the above, the Department ensures the following:
+      </p>
+      <ul>
+        <li>Ability to gain new skills faster – through curriculum and professional societies</li>
+        <li>Introducing industry courses in the curriculum as and when changes occur in technology.</li>
+        <li>Encouraging students towards working on real-time projects.</li>
+        <li>Exposure to the current technological developments relevant to the subject area of training.</li>
+        <li>Opportunity to practice communication and teamwork skills during pre-final year through Project-based learning (PBL).</li>
+        <li>Introducing research culture in our students who are interested in higher studies.</li>
+      </ul>
+    </div>
+
+    <h2 style="margin-top:50px;">Core Companies</h2>
+    
+    <div class="companies-section">
+      <p style="text-align:justify;line-height:1.8;margin-bottom:20px;">
+        Following is the list of core companies from India and Japan visiting NMAMIT, Nitte for placements to the students of the Department of Computer Science & Engineering:
+      </p>
+      
+      <h3>1. Indian Core Companies</h3>
+      <p class="company-list">
+        NUTANIX, IBM India Software Labs, MScripts, VMWare, Informatica, Oracle managed cloud services, Siemens Healthcare, Mercedes Benz, Juniper Networks India Pvt Ltd, Robert Bosch, Walmart Labs, Robosoft Technologies, YMedia Labs, ACI Worldwide Solutions Pvt Ltd, Analytics Quotient, Semnox Solutions, 99Games Pvt Ltd, Sony India Software Centre Private Limited, Hashedin Technologies, TEKsystems Global Services Private Limited, Avysh, CGI, Exito media concepts Pvt Ltd, Faurecia, SLK Software, Attra Infotech, Netskope, Allegion India Pvt Ltd, Gobal Delight, Medici Technologies Pvt Ltd, Brillio, Invenger Technologies, SpurTree Technologies, Rubik India Private Limited, EVIVE Software Analytics Pvt. Ltd., Loco, Trescon, Niveus Solutions <strong>(36 core companies)</strong>
+      </p>
+      
+      <h3 style="margin-top:30px;">2. Japanese Companies</h3>
+      <ul class="japanese-companies">
+        <li>Nidec-Read</li>
+        <li>AIBOD</li>
+        <li>Kobayashi create</li>
+        <li>Yokogawa Electric</li>
+        <li>Komatsu Kaihatsu Corp</li>
+      </ul>
+    </div>
+
+    <div class="image-gallery">
+      <h3>Placement Statistics</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="placement-image1.jpeg" alt="Placement Drive 1">
+          <p>Campus Placement Drive</p>
+        </div>
+        <div class="gallery-item">
+          <img src="placement-image2.jpeg" alt="Placement Drive 2">
+          <p>Industry Interaction Session</p>
+        </div>
+        <div class="gallery-item">
+          <img src="placement-image3.jpeg" alt="Placement Drive 3">
+          <p>Student Success Stories</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Computer Science & Engineering Department, NMAMIT. All rights reserved.
+  </footer>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function showSlides() {
+      slides.forEach(slide => slide.classList.remove('active'));
+      dots.forEach(dot => dot.classList.remove('active'));
+      
+      slideIndex++;
+      if (slideIndex > slides.length) {
+        slideIndex = 1;
+      }
+      
+      slides[slideIndex - 1].classList.add('active');
+      dots[slideIndex - 1].classList.add('active');
+      
+      setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        slideIndex = index;
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+        slides[index].classList.add('active');
+        dots[index].classList.add('active');
+      });
+    });
+
+    showSlides();
+  </script>
+</body>
+</html>

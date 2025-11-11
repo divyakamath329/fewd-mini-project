@@ -1,0 +1,564 @@
+/* faculty.css - Modern top-aligned layout with flip cards */
+
+/* Body override for faculty pages */
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  padding: 0;
+  color: #333;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Banner */
+.banner {
+  background: white;
+  padding: 20px;
+  margin-bottom: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.banner img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== SEARCH AND FILTER BAR AT TOP ===== */
+.search-filter-container {
+  background: white;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.search-filter-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Search Box at Top */
+.search-box-top {
+  flex: 1;
+  min-width: 250px;
+  max-width: 500px;
+}
+
+.search-box-top input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s;
+  box-sizing: border-box;
+}
+
+.search-box-top input:focus {
+  border-color: #003366;
+  box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.1);
+}
+
+/* Filter Button Container */
+.filter-button-container {
+  position: relative;
+}
+
+.filter-toggle-btn {
+  background: #003366;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+  box-shadow: 0 2px 8px rgba(0,51,102,0.2);
+}
+
+.filter-toggle-btn:hover {
+  background: #0055a5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,51,102,0.3);
+}
+
+.filter-toggle-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Filter Dropdown Panel */
+.filter-panel {
+  display: none;
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  width: 320px;
+  max-height: 500px;
+  overflow-y: auto;
+  z-index: 1300;
+  animation: slideDown 0.3s ease;
+}
+
+.filter-panel.active {
+  display: block;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.filter-panel-header {
+  padding: 16px 20px;
+  border-bottom: 2px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #003366;
+  color: white;
+  border-radius: 12px 12px 0 0;
+}
+
+.filter-panel-header h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.close-filter {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.close-filter:hover {
+  transform: rotate(90deg);
+}
+
+.filter-panel-body {
+  padding: 15px;
+}
+
+/* Filter Groups */
+.filter-group {
+  margin-bottom: 12px;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.filter-group-header {
+  background: #f8f9fa;
+  padding: 12px 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s;
+  font-weight: 500;
+  color: #333;
+}
+
+.filter-group-header:hover {
+  background: #003366;
+  color: white;
+}
+
+.filter-group-header .arrow {
+  font-size: 12px;
+  transition: transform 0.3s;
+}
+
+.filter-group-header.active .arrow {
+  transform: rotate(180deg);
+}
+
+.filter-group-content {
+  display: none;
+  padding: 10px;
+  background: white;
+}
+
+.filter-group-content.active {
+  display: block;
+}
+
+.filter-group-content div {
+  padding: 10px 12px;
+  margin: 5px 0;
+  background: #f8f9fa;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+.filter-group-content div:hover {
+  background: #003366;
+  color: white;
+  transform: translateX(5px);
+}
+
+/* Show All Button */
+.show-all-btn {
+  width: 100%;
+  padding: 12px;
+  background: #003366;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+  margin-top: 10px;
+}
+
+.show-all-btn:hover {
+  background: #0055a5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,51,102,0.3);
+}
+
+/* ===== RESULTS INFO ===== */
+.results-info {
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin: 25px auto;
+  text-align: center;
+  font-weight: 600;
+  color: #003366;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  font-size: 15px;
+  max-width: 1200px;
+}
+
+/* ===== FACULTY CARDS GRID - SPREAD OUT ===== */
+.faculty-container {
+  display: grid;
+grid-template-columns: repeat(4, 1fr);  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 40px auto;
+  padding: 0 20px;
+}
+
+/* Card Styling */
+.card {
+  background: white;
+  border-radius: 12px;
+  perspective: 1300px;
+  height: 380px;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  padding: 25px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-front {
+  background: linear-gradient(135deg, #003366, #0055a5);
+  color: white;
+  text-align: center;
+}
+
+.card-front img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 15px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-front .name-text {
+  color: white;
+  margin: 10px 0 5px 0;
+  font-size: 1.1em;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.3;
+  padding: 0;
+}
+
+.card-front .designation-text {
+  color: white;
+  margin: 5px 0 0 0;
+  font-size: 0.95em;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.card-back {
+  background: white;
+  transform: rotateY(180deg);
+  text-align: center;
+}
+
+.card-back h3 {
+  color: #003366;
+  margin-bottom: 15px;
+  text-align: center;
+  padding: 0;
+}
+
+.card-back .back-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card-back .back-actions button {
+  background: #003366;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.card-back .back-actions button:hover {
+  background: #0055a5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,51,102,0.3);
+}
+
+/* ===== MODAL ===== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 1300;
+  padding: 20px;
+  overflow: auto;
+}
+
+.modal .modal-content {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  overflow: auto;
+  position: relative;
+}
+
+.close-modal {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  border: none;
+  background: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.3s;
+  line-height: 1;
+}
+
+.close-modal:hover {
+  color: #003366;
+}
+
+/* Dropdown/accordion inside modal */
+.dropdown-section {
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.dropdown-header {
+  background: #003366;
+  color: white;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.dropdown-header:hover {
+  background: #0055a5;
+}
+
+.dropdown-body {
+  display: none;
+  padding: 15px;
+  background: #fafafa;
+  color: #333;
+}
+
+.dropdown-body.open {
+  display: block;
+}
+
+.dropdown-body ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.dropdown-body li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .faculty-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .faculty-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+  .search-box-top {
+    max-width: 100%;
+  }
+
+  .filter-button-container {
+    width: 100%;
+  }
+
+  .filter-toggle-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .filter-panel {
+    left: 0;
+    right: 0;
+    width: calc(100% - 40px);
+    margin: 0 20px;
+  }
+
+  .faculty-container {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    height: 360px;
+  }
+
+  .card-front img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .modal .modal-content {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .faculty-container {
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+  }
+ 
+  .search-filter-container {
+    padding: 15px;
+  }
+
+  .card {
+    height: 340px;
+  }
+
+  .card-front img {
+    width: 110px;
+    height: 110px;
+  }
+
+  .card-front .name-text {
+    font-size: 1em;
+  }
+
+  .card-front .designation-text {
+    font-size: 0.9em;
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Faculty - Computer Science & Engineering</title>
+  <link rel="stylesheet" href="dept.css" />
+  <link rel="stylesheet" href="faculty.css" />
+</head>
+<body>
+  <header>Computer Science & Engineering</header>
+  <div class="banner">
+        <img src="nittelogo.png" alt="Department Banner" style="width: 80%; height:auto;">
+
+    <div class="cta">
+      <a href="index.html" class="btn">Home</a>
+      <a href="faculty.html" class="btn">Faculty</a>
+      <a href="alumni.html" class="btn">Alumni</a>
+      <a href="about.html" class="btn">About</a>
+      <a href="placement.html" class="btn">Placement</a>
+      <a href="contact.html" class="btn">Contact</a>
+    </div>
+  </div>
+
+  <!-- Search and Filter Bar -->
+  <div class="search-filter-container">
+    <div class="search-filter-wrapper">
+      <!-- Search Box -->
+      <div class="search-box-top">
+        <input type="text" id="searchInput" placeholder="🔍 Search faculty by name..." />
+      </div>
+
+      <!-- Filter Button -->
+      <div class="filter-button-container">
+        <button class="filter-toggle-btn" onclick="toggleFilterPanel()">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+            <circle cx="7" cy="6" r="2" fill="currentColor"></circle>
+            <circle cx="14" cy="12" r="2" fill="currentColor"></circle>
+            <circle cx="17" cy="18" r="2" fill="currentColor"></circle>
+          </svg>
+          <span>Filters</span>
+        </button>
+
+        <!-- Filter Dropdown Panel -->
+        <div id="filterPanel" class="filter-panel">
+          <div class="filter-panel-header">
+            <h4>Filter Faculty</h4>
+            <button class="close-filter" onclick="toggleFilterPanel()">×</button>
+          </div>
+
+          <div class="filter-panel-body">
+            <!-- Designation Filter -->
+            <div class="filter-group">
+              <div class="filter-group-header" onclick="toggleFilterGroup('designation')">
+                <span>By Designation</span>
+                <span class="arrow">▼</span>
+              </div>
+              <div id="designation-submenu" class="filter-group-content"></div>
+            </div>
+
+            <!-- Qualification Filter -->
+            <div class="filter-group">
+              <div class="filter-group-header" onclick="toggleFilterGroup('qualification')">
+                <span>By Qualification</span>
+                <span class="arrow">▼</span>
+              </div>
+              <div id="qualification-submenu" class="filter-group-content"></div>
+            </div>
+
+            <!-- Alphabet Filter -->
+            <div class="filter-group">
+              <div class="filter-group-header" onclick="toggleFilterGroup('alphabet')">
+                <span>By Alphabet</span>
+                <span class="arrow">▼</span>
+              </div>
+              <div id="alphabet-submenu" class="filter-group-content"></div>
+            </div>
+
+            <!-- Show All Button -->
+            <button class="show-all-btn" onclick="showAllFaculty()">Show All Faculty</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Results Info -->
+  <div id="resultsInfo" class="results-info">Loading faculty...</div>
+
+  <!-- Faculty Cards Container -->
+  <div id="facultyContainer" class="faculty-container"></div>
+
+  <!-- Modal for Read More -->
+  <div id="facultyModal" class="modal">
+    <div class="modal-content">
+      <button class="close-modal" onclick="closeModal()">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer style="text-align:center;padding:20px;background-color:#003366;color:white;margin-top:40px;">
+    &copy; 2025 Computer Science & Engineering Department, NMAMIT. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

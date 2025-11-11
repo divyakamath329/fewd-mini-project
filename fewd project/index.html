@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer and Engineering</title>
+  <style>
+    /* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #003366; /* dark blue */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Banner image styling */
+.banner img {
+    display: block;
+    margin: 20px auto; /* centers the image */
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px; /* optional rounded corners */
+}
+
+/* Second image inside .img */
+.img img {
+    display: block;
+    margin: 20px auto;
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Call-to-action navigation buttons */
+.cta {
+    text-align: center;
+    margin: 20px 0;
+}
+.cta {
+    text-align: center; /* centers all inline-block buttons inside */
+    margin: 20px 0;     /* optional spacing above and below */
+}
+
+.cta .btn {
+    display: inline-block; 
+    background-color: #003366;
+    color: white;
+    padding: 12px 25px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.cta .btn:hover {
+    background-color: #0055a5;
+}
+
+/* Paragraph / info text styling */
+
+h3 {
+  max-width: 1300px;   /* limit width for readability */
+  margin: 10px auto;   /* centers h3 */
+  padding: 0 20px;     /* space on sides for smaller screens */
+  text-align: justify; /* makes edges straight */
+  font-size: 16px;     /* readable font size */
+  line-height: 1.6;    /* space between lines */
+  color: #333;
+}
+
+.clubs-section {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.clubs-section h2 {
+  text-align: center;
+  font-size: 2em;
+  color: #003366;
+  margin-bottom: 30px;
+}
+
+.club {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.club-btn {
+    width: 100%;
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    font-size: 1em;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.3s ease;
+    display: flex;
+    justify-content: space-between; /* plus at the end */
+    align-items: center;
+}
+
+.club-btn:hover {
+    background-color: #0055a5;
+}
+
+.dropdown-icon {
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    vertical-align: middle;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.plus {
+    transition: transform 0.3s ease;
+    font-weight: bold;
+}
+
+.club-content {
+  display: none;
+  padding: 15px;
+  background-color: #f9f9f9;
+  border-top: 1px solid #ddd;
+}
+
+.club-content h3 {
+  display: flex;
+  align-items: center;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.club-content p {
+  margin: 0 0 10px 0;
+}
+
+.club-content a {
+  color: #003366;
+  text-decoration: none;
+}
+
+.club-content a:hover {
+  text-decoration: underline;
+}
+.dropdown-icon {
+    width: 100px;
+    height: 100px;
+    margin-left: 10px;
+    vertical-align: middle;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.campus-slider {
+  overflow: hidden;
+  max-width: 1300px; /* full container width */
+  margin: 30px auto;
+}
+
+.slider-track {
+  display: flex;
+  gap: 20px; /* gap between images */
+  transition: transform 0.5s ease-in-out;
+}
+
+.slider-track img {
+  width: calc((100% - 60px) / 4); /* 4 images per slide with gaps */
+  height: 200px; /* taller image */
+  object-fit: cover;
+  border-radius: 10px;
+}
+/* Slide animation */
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-25%); }
+  50%  { transform: translateX(-50%); }
+  75%  { transform: translateX(-75%); }
+  100% { transform: translateX(0); }
+}
+
+.big-slider {
+  width: 1300px; /* container size */
+  height: 600px;
+  margin: 40px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+}
+
+.big-slider-track {
+  display: flex;
+  width: max-content; /* ensures track fits all images */
+  transition: transform 0.8s ease-in-out;
+}
+
+.big-slider img {
+  width: 1300px; /* exactly one image fits container */
+  height: 600px;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+  <header> 
+    Department of Computer science & Engineering
+  </header>
+  <div class="banner">
+    <img src="nittelogo.png" alt="Department Banner" style="width: 80%; height:auto;">
+ 
+    
+       <div class="cta">
+    
+    <a href="index.html" class="btn">Home</a> 
+    <a href="faculty.html"class="btn">Faculty</a>
+    <a href="alumini.html" class="btn">Alumini</a>
+    <a href="about.html" class="btn">About</a>
+    <a href="placement.html" class="btn">Placement</a>
+    <a href="contact.html" class="btn">Contact</a>
+    
+  </div>
+<div class="big-slider">
+  <div class="big-slider-track">
+    <img src="sample11.jpeg" alt="Second slide">
+    <img src="sample12.jpeg" alt="Third slide">
+    <img src="sample13.jpeg" alt="Fifth slide">  
+    <img src="sample14.jpeg" alt="Sixth slide">
+    <img src="sample15.jpeg" alt="Seventh slide">
+    <img src="sample16.jpeg" alt="Eighth slide">
+  </div>
+</div>
+
+
+
+<div class="container">
+  <h3>
+The Department of Computer Science & Engineering, established in 1986, offers UG, PG and research (leading to M.Sc. and Ph.D.) programs. The Department practices outcome-based education since 2014. With state-of-the-art laboratories and other supporting facilities to provide enhanced learning environment, the Department boasts of well qualified teaching faculty with rich research, teaching and industrial experience.
+
+The Department has excellent placement track record in reputed industries with an average of 80 – 85% placement of eligible students over the years. The Department regularly conducts audit courses, and special courses on advanced topics, to bridge the gap between the curriculum and the need of the industry. The Department offers M.Tech programs in Computer Science & Engineering and Cyber Security. From the year 2022-23 M.Tech program is under Nitte University.
+
+  </h3>
+</div>
+ <section class="campus-slider">
+  <div class="slider-track">
+    <img src="campus1.png" alt="Campus 1">
+    <img src="campus2.png" alt="Campus 2">
+    <img src="campus3.png" alt="Campus 3">
+    <img src="campus4.png" alt="Campus 4">
+    <img src="campus5.png" alt="Campus 5">
+    <img src="campus6.png" alt="Campus 6"> 
+    <img src="campus7.png" alt="Campus 7">
+    <img src="campus8.png" alt="Campus 8"> 
+  </div>
+</section>
+<section class="clubs-section">
+  <h2>Clubs & Chapters</h2>
+
+  <!-- CSI -->
+  <div class="club">
+    <button class="club-btn">
+      Computer Society of India (CSI)
+      <span class="plus">+</span>
+    </button>
+    <div class="club-content">
+      <h3>About CSI <img src="csi.png" alt="CSI Logo" class="dropdown-icon"></h3>
+      <p>The Computer Society of India (CSI), started in 2007, aims at imparting technical knowledge and ethical responsibilities in students. It encourages and motivates students to organize and volunteer in workshops & events, fostering responsibility, confidence, and determination. It provides hands-on workshops, technical talks, and practical implementation of classroom knowledge.</p>
+    </div>
+  </div>
+
+  <!-- ACM -->
+  <div class="club">
+    <button class="club-btn">
+      Association for Computing Machinery (ACM)
+      <span class="plus">+</span>
+    </button>
+    <div class="club-content">
+      <h3>About ACM <img src="acm.png" alt="ACM Logo" class="dropdown-icon"></h3>
+      <p>ACM brings together computing educators, researchers, and professionals to inspire dialogue, share resources, and address computing challenges. It supports professional growth through life-long learning, career development, and networking. With members worldwide, ACM fosters technical excellence and awareness in computing globally.</p>
+    </div>
+  </div>
+
+  <!-- IE(I) -->
+  <div class="club">
+    <button class="club-btn">
+      The Institution of Engineers (India)
+      <span class="plus">+</span>
+    </button>
+    <div class="club-content">
+      <h3>About IE(I) <img src="India.png" alt="IEI Logo" class="dropdown-icon"></h3>
+      <p>The Institution of Engineers (India) is the world’s largest multi-disciplinary engineering professional society. Established in 1920, it conducts examinations and provides professional recognition equivalent to B.E./B.Tech. NMAMIT has a student chapter with about 1500 members conducting technical programs at various levels.</p>
+    </div>
+  </div>
+
+  <!-- ACE -->
+  <div class="club">
+    <button class="club-btn">
+      Association of Computer Engineers (ACE)
+      <span class="plus">+</span>
+    </button>
+    <div class="club-content">
+      <h3>About ACE <img src="ace.png" alt="ACE Logo" class="dropdown-icon"></h3>
+      <p>ACE, formed by CSE students at NMAMIT, provides a platform for co-curricular activities and skill development. Activities include workshops, cultural events, alumni interaction, technical talks, and participation in competitions, encouraging students to explore their talents beyond the classroom.</p>
+    </div>
+  </div>
+
+  <!-- Finite Loop -->
+  <div class="club">
+    <button class="club-btn">
+      Finite Loop Club (FLC)
+      <span class="plus">+</span>
+    </button>
+    <div class="club-content">
+      <h3>About Finite Loop <img src="loop.png" alt="Finite Loop Logo" class="dropdown-icon"></h3>
+      <p>Founded in 2016, FLC is the official coding community of NMAMIT. Its mission is to transform ideas into reality through coding, real-time projects, workshops, and competitions. It fosters creativity, collaboration, and innovation, mentoring students to become future-ready software professionals.</p>
+    </div>
+  </div>
+
+</section>
+  
+
+<footer style="text-align: center; padding: 20px; background-color: #003366; color: white; margin-top: 20px;">
+    &copy; 2025 Computer Science & Engineering Department, NMAMIT. All rights reserved.
+  </footer>   
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+
+  // ========== CLUB DROPDOWNS ==========
+  const clubButtons = document.querySelectorAll('.club-btn');
+
+  clubButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const content = btn.nextElementSibling;
+      const plus = btn.querySelector('.plus');
+      const isOpen = content.style.display === 'block';
+
+      // Close all others
+      document.querySelectorAll('.club-content').forEach(c => c.style.display = 'none');
+      document.querySelectorAll('.plus').forEach(p => p.textContent = '+');
+
+      // Toggle the clicked one
+      if (!isOpen) {
+        content.style.display = 'block';
+        plus.textContent = '–';
+      }
+    });
+  });
+
+  // ========== SMALL IMAGE SLIDER ==========
+  const track = document.querySelector('.slider-track');
+  const images = document.querySelectorAll('.slider-track img');
+  if (track && images.length > 0) {
+    let index = 0;
+    const visibleImages = 4;
+    const gap = 2;
+    const intervalMs = 2500;
+
+    function slide() {
+      const imgWidth = images[0].offsetWidth;
+      if (!imgWidth) return;
+      const slideWidth = imgWidth + gap;
+      index++;
+      if (index > images.length - visibleImages) index = 0;
+      track.style.transform = `translateX(-${slideWidth * index}px)`;
+    }
+
+    track.style.transition = 'transform 0.6s ease-in-out';
+    let timer = setInterval(slide, intervalMs);
+    track.addEventListener('mouseenter', () => clearInterval(timer));
+    track.addEventListener('mouseleave', () => timer = setInterval(slide, intervalMs));
+  }
+
+  // ========== BIG IMAGE SLIDER ==========
+  const bigTrack = document.querySelector('.big-slider-track');
+  const bigImages = document.querySelectorAll('.big-slider-track img');
+  if (bigTrack && bigImages.length > 0) {
+    let bigIndex = 0;
+    const bigInterval = 2000;
+
+    function bigSlide() {
+      const width = bigImages[0].clientWidth;
+      if (!width) return;
+      bigIndex++;
+      if (bigIndex >= bigImages.length) bigIndex = 0;
+      bigTrack.style.transform = `translateX(-${width * bigIndex}px)`;
+    }
+
+    bigTrack.style.transition = 'transform 0.8s ease-in-out';
+    let bigTimer = setInterval(bigSlide, bigInterval);
+    bigTrack.addEventListener('mouseenter', () => clearInterval(bigTimer));
+    bigTrack.addEventListener('mouseleave', () => bigTimer = setInterval(bigSlide, bigInterval));
+  }
+
+});
+</script>
+</body>
+</html>
